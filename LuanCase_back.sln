@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33110.190
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LuanCaseApi", "LuanCase_back\LuanCaseApi.csproj", "{2896B531-1E27-4849-B4DD-6FAA47CF590B}"
+	ProjectSection(ProjectDependencies) = postProject
+		{44D9BE8C-1E16-4C1F-A0AB-62BCD8653F27} = {44D9BE8C-1E16-4C1F-A0AB-62BCD8653F27}
+		{50150163-02D0-4812-B3C6-0CC41BF3CE17} = {50150163-02D0-4812-B3C6-0CC41BF3CE17}
+		{EAF34AA1-5498-4BD2-AACD-C30695941D6E} = {EAF34AA1-5498-4BD2-AACD-C30695941D6E}
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LuanCaseApi.Application", "Application\LuanCaseApi.Application.csproj", "{50150163-02D0-4812-B3C6-0CC41BF3CE17}"
+	ProjectSection(ProjectDependencies) = postProject
+		{44D9BE8C-1E16-4C1F-A0AB-62BCD8653F27} = {44D9BE8C-1E16-4C1F-A0AB-62BCD8653F27}
+		{EAF34AA1-5498-4BD2-AACD-C30695941D6E} = {EAF34AA1-5498-4BD2-AACD-C30695941D6E}
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LuanCaseApi.Domain", "LuanCaseApi.Domain\LuanCaseApi.Domain.csproj", "{44D9BE8C-1E16-4C1F-A0AB-62BCD8653F27}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LuanCaseApi.Persistence", "LuanCaseApi.Persistence\LuanCaseApi.Persistence.csproj", "{EAF34AA1-5498-4BD2-AACD-C30695941D6E}"
+	ProjectSection(ProjectDependencies) = postProject
+		{44D9BE8C-1E16-4C1F-A0AB-62BCD8653F27} = {44D9BE8C-1E16-4C1F-A0AB-62BCD8653F27}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2896B531-1E27-4849-B4DD-6FAA47CF590B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2896B531-1E27-4849-B4DD-6FAA47CF590B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2896B531-1E27-4849-B4DD-6FAA47CF590B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2896B531-1E27-4849-B4DD-6FAA47CF590B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50150163-02D0-4812-B3C6-0CC41BF3CE17}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50150163-02D0-4812-B3C6-0CC41BF3CE17}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50150163-02D0-4812-B3C6-0CC41BF3CE17}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50150163-02D0-4812-B3C6-0CC41BF3CE17}.Release|Any CPU.Build.0 = Release|Any CPU
+		{44D9BE8C-1E16-4C1F-A0AB-62BCD8653F27}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44D9BE8C-1E16-4C1F-A0AB-62BCD8653F27}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44D9BE8C-1E16-4C1F-A0AB-62BCD8653F27}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44D9BE8C-1E16-4C1F-A0AB-62BCD8653F27}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EAF34AA1-5498-4BD2-AACD-C30695941D6E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EAF34AA1-5498-4BD2-AACD-C30695941D6E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EAF34AA1-5498-4BD2-AACD-C30695941D6E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EAF34AA1-5498-4BD2-AACD-C30695941D6E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C1E51FE3-62FD-4C62-B06C-565BE7059B8E}
+	EndGlobalSection
+EndGlobal

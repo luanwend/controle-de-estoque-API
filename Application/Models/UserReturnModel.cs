@@ -1,0 +1,19 @@
+﻿using LuanCaseApi.Domain.Enums;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace LuanCaseApi.Application.Models
+{
+    public class UserReturnModel
+    {
+        public string Id { get; set; }  
+        public string Name { get; set; }
+        public string Email { get; set; }
+
+        public eUserPermission Permission { get; set; }
+       
+    }
+}
